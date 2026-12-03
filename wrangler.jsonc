@@ -2,7 +2,7 @@
   "name": "envex-cmms-v2",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./dist",
+    "directory": "./envex-cmms-v2/envex-cmms-v2/dist",
     "not_found_handling": "single-page-application"
   }
 }
